@@ -43,9 +43,6 @@ Route::middleware(['auth', 'role:Management'])->group(function () {
         return view('Management.Home');
     })->name('home');
 
-    Route::get('/leagues', function () {
-        return view('Management.Leagues');
-    });
 
     Route::get('/scoreboard', function () {
         return view('Management.Scoreboard');

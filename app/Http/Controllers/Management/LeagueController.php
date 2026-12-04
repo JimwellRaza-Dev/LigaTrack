@@ -16,7 +16,7 @@ class LeagueController extends Controller
             ->map(fn ($league) => $this->formatLeague($league))
             ->values();
 
-        return view('management.leagues', compact('leagues'));
+        return view('Management.leagues', compact('leagues'));
     }
 
     public function addLeague(Request $request)
