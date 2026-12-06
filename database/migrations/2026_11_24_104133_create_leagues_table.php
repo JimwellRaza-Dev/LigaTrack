@@ -20,6 +20,8 @@ return new class extends Migration
                 ->onDelete('cascade');
 
             $table->string('league_name');
+            $table->boolean('ongoing')->default(true);
+            $table->timestamp('finished_at')->nullable();
 
             $table->timestamps();
 
